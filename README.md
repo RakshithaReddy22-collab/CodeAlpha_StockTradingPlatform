@@ -15,6 +15,16 @@ A stock trading simulator with virtual money. Prices and news are simulated.
 ## Concepts used
 OOP, collections, file handling, serialization, Swing
 
+## Project files
+|      File        |            Purpose                 |
+| Stock.java       | Stock details and price changes    |
+| User.java        | Cash, shares, buy and sell         |
+| Transaction.java | Record of each buy and sell        |
+| MarketNews.java  | Simulated news that moves prices   |
+| Coach.java       | Risk score and advice              |
+| Main.java        | Console version and file saving    |
+| TradingApp.java  | Window version and graph           |
+
 ## How to run
     javac *.java
     java TradingApp    (window version)
